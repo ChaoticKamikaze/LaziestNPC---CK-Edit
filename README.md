@@ -1,5 +1,4 @@
-Modified version to add more features and fixes.
-EN Translation:
+Modified version to add more features and fixes. 
 ## Mod: Normal NPC
 
 This is an NPC-focused utility mod for [**tModLoader**](https://store.steampowered.com/app/1281930/tModLoader/) on Steam.
